@@ -1,1 +1,1 @@
-<img width="736" height="736" alt="3__fliter--warm-sea__channel--red__mode--normal" src="https://github.com/user-attachments/assets/4ace355a-f617-400a-860b-4d7fdb60b743" />
+<img width="500" alt="3__fliter--warm-sea__channel--red__mode--normal (2)" src="https://github.com/user-attachments/assets/cac7f3ce-d23c-4ecf-86be-8001d29ba34a" />
